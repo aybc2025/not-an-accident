@@ -1,0 +1,32 @@
+.list { display: grid; gap: 0; }
+.measure { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s2); padding: var(--s5) 0; border-top: 1px solid var(--asphalt-3); scroll-margin-top: 72px; }
+.measure:target { box-shadow: inset 4px 0 0 var(--crossing); padding-inline-start: var(--s4); }
+@media (min-width: 900px) { .measure { grid-template-columns: minmax(0, 1fr) 260px; gap: var(--s3) var(--s6); } }
+.measure h3 { font-size: var(--fs-heading); font-weight: 900; }
+.measure p { margin: 0; color: var(--kerb-light); font-size: var(--fs-meta); }
+.what { color: var(--paint) !important; font-size: var(--fs-body) !important; }
+.effect { font: 700 var(--fs-heading)/1.2 var(--mono); color: var(--crossing); }
+.meter { display: inline-flex; gap: 3px; vertical-align: middle; margin-inline-end: var(--s2); }
+.meter i { width: 14px; height: 8px; border-radius: 1px; background: var(--asphalt-3); }
+.meter i.on { background: var(--crossing); }
+.evid { font-size: var(--fs-label); color: var(--kerb-light); }
+.count { all: unset; cursor: pointer; font-weight: 700; color: var(--crossing); font-size: var(--fs-meta); text-decoration: underline; text-underline-offset: 3px; }
+.count:focus-visible { outline: 3px solid var(--crossing); outline-offset: 2px; }
+.src { font-size: var(--fs-label); }
+.src a { color: var(--kerb-light); }
+.cases { display: grid; gap: var(--s4); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .cases { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.case { background: var(--paint); border-radius: var(--r); padding: var(--s5); display: flex; flex-direction: column; gap: var(--s2); }
+.case h3 { font-size: var(--fs-heading); font-weight: 900; }
+.case .result { font-weight: 700; font-size: var(--fs-body); }
+.case p { margin: 0; font-size: var(--fs-meta); color: var(--kerb); }
+.case ul { margin: auto 0 0; padding: 0; list-style: none; font-size: var(--fs-label); }
+.case li { padding-top: var(--s1); }
+.pillars { display: grid; gap: var(--s3); grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); margin-top: var(--s4); }
+.pillar { border-top: 4px solid var(--crossing); padding-top: var(--s2); }
+.pillar strong { display: block; font-size: var(--fs-body); }
+.pillar span { font-size: var(--fs-meta); color: var(--kerb-light); }
+.speed { display: grid; gap: var(--s2); margin-top: var(--s4); max-width: 560px; }
+.speedRow { display: grid; grid-template-columns: 72px minmax(0, 1fr) 48px; gap: var(--s3); align-items: center; font-size: var(--fs-meta); }
+.speedRow i { display: block; height: 16px; border-radius: 2px; background: var(--stop); }
+.speedRow span:last-child { font-family: var(--mono); text-align: end; }

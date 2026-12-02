@@ -1,0 +1,114 @@
+{
+  "measures": [
+    {
+      "id": "speed",
+      "name": "Safe speeds, designed in",
+      "what": "Set 30 km/h where people walk and cycle, and build the street so that speed feels natural: narrower lanes, tighter corners, raised crossings.",
+      "evidence": "A US study of pedestrian crashes found the average risk of death reaches 10% at an impact speed of about 37 km/h, 25% at about 51 km/h and 50% at about 68 km/h.",
+      "effect": "Survival falls steeply above 30 km/h",
+      "strength": 4,
+      "source": { "title": "Tefft (2011), Impact Speed and a Pedestrian's Risk of Severe Injury or Death, AAA Foundation", "url": "https://aaafoundation.org/impact-speed-pedestrians-risk-severe-injury-death/" },
+      "rules": [ { "modes": ["walking", "skateboard", "cycling", "motorcycle"] }, { "singleVehicle": true } ]
+    },
+    {
+      "id": "lpi",
+      "name": "Leading pedestrian intervals",
+      "what": "The walk signal starts a few seconds before drivers get a green, so people are already in the crosswalk and visible before turning cars move.",
+      "evidence": "US Federal Highway Administration evaluation: a 13% reduction in pedestrian-vehicle crashes at intersections. Cheap where only signal timing changes.",
+      "effect": "13% fewer pedestrian crashes",
+      "strength": 3,
+      "source": { "title": "FHWA Proven Safety Countermeasures: Leading Pedestrian Interval", "url": "https://highways.dot.gov/media/49211" },
+      "rules": [ { "modes": ["walking", "skateboard"], "precision": ["intersection"], "parkingLot": false } ]
+    },
+    {
+      "id": "refuge",
+      "name": "Medians and pedestrian refuge islands",
+      "what": "Break a wide crossing into two short ones, with a protected place to wait in the middle.",
+      "evidence": "FHWA lists a 32% reduction in pedestrian crashes; IIHS summarises FHWA's estimate as roughly halving pedestrian crashes at marked crosswalks.",
+      "effect": "32% fewer pedestrian crashes",
+      "strength": 3,
+      "source": { "title": "FHWA Safe Transportation for Every Pedestrian (STEP) poster", "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/2022-06/Revised_STEP_Poster_Jan2020_revised_508compliant.pdf" },
+      "rules": [ { "modes": ["walking", "skateboard"], "roadOwner": ["mrn", "provincial"] } ]
+    },
+    {
+      "id": "phb",
+      "name": "Signalized crossings between intersections",
+      "what": "Pedestrian hybrid beacons give people a red-light-protected crossing on busy multi-lane roads where blocks are long.",
+      "evidence": "FHWA lists a 55% reduction in pedestrian crashes for pedestrian hybrid beacons.",
+      "effect": "55% fewer pedestrian crashes",
+      "strength": 3,
+      "source": { "title": "FHWA Safe Transportation for Every Pedestrian (STEP) poster", "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/2022-06/Revised_STEP_Poster_Jan2020_revised_508compliant.pdf" },
+      "rules": [ { "modes": ["walking", "skateboard"], "precision": ["block"], "roadOwner": ["mrn", "provincial"] } ]
+    },
+    {
+      "id": "raised",
+      "name": "Raised crosswalks and intersections",
+      "what": "Bring the crossing up to sidewalk height so drivers slow down where people cross, on local streets and at driveways and parking-lot entrances.",
+      "evidence": "A meta-analysis summarised by IIHS found raised crosswalks cut injury pedestrian crashes by 46%.",
+      "effect": "46% fewer injury crashes",
+      "strength": 3,
+      "source": { "title": "IIHS-HLDI Safety Solution: pedestrian crossings", "url": "https://www.iihs.org/media/39aa08e0-a985-4534-8630-ea2d7c318b8d/MvL4ng/Topics/Research%20summaries/IIHS-HLDI%20Safety%20Solution%E2%80%94pedestrian%20crossings.pdf" },
+      "rules": [ { "modes": ["walking", "skateboard"], "roadOwner": ["city", "private"] } ]
+    },
+    {
+      "id": "visibility",
+      "name": "Daylighting and crosswalk visibility",
+      "what": "Keep the last car-length before each crosswalk clear of parking, and use high-visibility markings and signs so drivers see people sooner.",
+      "evidence": "FHWA lists a 23% to 48% reduction in crashes for crosswalk visibility enhancements. Daylighting is central to Hoboken's record of no traffic deaths since 2017.",
+      "effect": "23–48% fewer crashes",
+      "strength": 3,
+      "source": { "title": "FHWA Safe Transportation for Every Pedestrian (STEP) poster", "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/2022-06/Revised_STEP_Poster_Jan2020_revised_508compliant.pdf" },
+      "rules": [ { "modes": ["walking", "skateboard", "cycling"], "precision": ["intersection"] } ]
+    },
+    {
+      "id": "lighting",
+      "name": "Lighting at crossings and along arterials",
+      "what": "Light crosswalks and intersections so drivers can see people on foot in winter mornings and evenings.",
+      "evidence": "FHWA reports that 76% of US pedestrian deaths happen at night and lists lighting as a proven safety countermeasure.",
+      "effect": "Proven countermeasure for night crashes",
+      "strength": 3,
+      "source": { "title": "FHWA Every Day Counts: Nighttime Visibility for Safety", "url": "https://www.fhwa.dot.gov/innovation/everydaycounts/edc_7/nighttime_visibility.cfm" },
+      "rules": [ { "modes": ["walking", "skateboard", "cycling"], "light": ["dark", "twilight"] } ]
+    },
+    {
+      "id": "road-diet",
+      "name": "Road reconfiguration",
+      "what": "Convert four undivided lanes to two through lanes with a centre turn lane, freeing space for refuge islands, bike lanes or wider sidewalks.",
+      "evidence": "FHWA lists a 19% to 47% reduction in total crashes.",
+      "effect": "19–47% fewer crashes",
+      "strength": 3,
+      "source": { "title": "FHWA Safe Transportation for Every Pedestrian (STEP) poster", "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/2022-06/Revised_STEP_Poster_Jan2020_revised_508compliant.pdf" },
+      "rules": [ { "roadOwner": ["mrn", "provincial"] } ]
+    },
+    {
+      "id": "cameras",
+      "name": "Speed safety cameras",
+      "what": "Fixed and mobile cameras on the arterials where speeding causes the worst harm.",
+      "evidence": "FHWA: fixed units can reduce crashes on urban principal arterials by up to 54%, and injury crashes by up to 47%.",
+      "effect": "Up to 47% fewer injury crashes",
+      "strength": 3,
+      "source": { "title": "FHWA Proven Safety Countermeasures booklet", "url": "https://highways.dot.gov/sites/fhwa.dot.gov/files/2022-06/FHWA-SA-21-071_PSC%20Booklet.pdf" },
+      "rules": [ { "roadOwner": ["mrn", "provincial"] } ]
+    },
+    {
+      "id": "side-guards",
+      "name": "Truck side guards",
+      "what": "Panels between a truck's wheels that stop a person from falling under the rear wheels in a side impact. Cities can require them on their own and contracted fleets.",
+      "evidence": "After the United Kingdom required side guards, cyclist deaths in side-impact truck crashes fell 61% and pedestrian deaths 20%.",
+      "effect": "61% fewer cyclist deaths in side impacts",
+      "strength": 3,
+      "source": { "title": "US DOT Volpe Center: Truck Lateral Protective Device resources", "url": "https://www.volpe.dot.gov/LPDs" },
+      "rules": [ { "vehicles": ["semi", "commercial-truck"], "modes": ["walking", "skateboard", "cycling"] } ]
+    },
+    {
+      "id": "direct-vision",
+      "name": "Direct-vision trucks and truck routing",
+      "what": "Require heavy trucks entering busy areas to meet a cab-visibility standard, and keep through-trucks on routes built for them.",
+      "evidence": "Transport for London reports that fatal collisions where driver vision was a factor fell 75% after its Direct Vision Standard for heavy trucks.",
+      "effect": "75% fewer vision-related truck deaths",
+      "strength": 2,
+      "source": { "title": "Transport for London: lorry safety and the Direct Vision Standard", "url": "https://www.tfl.gov.uk/info-for/media/press-releases/2023/june/tfl-and-london-councils-progress-plans-to-further-improve-lorry-safety-in-london" },
+      "rules": [ { "vehicles": ["semi", "commercial-truck", "bus"], "modes": ["walking", "skateboard", "cycling"] } ]
+    }
+  ]
+}

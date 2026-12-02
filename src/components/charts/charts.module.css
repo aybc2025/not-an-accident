@@ -1,0 +1,33 @@
+.frame { margin: 0; display: flex; flex-direction: column; gap: var(--s3); }
+.frame h3 { font-size: var(--fs-heading); font-weight: 900; line-height: 1.15; }
+.frame .how { font-size: var(--fs-label); color: var(--kerb); margin: 0; }
+.rows { display: grid; gap: var(--s2); }
+.row { display: grid; grid-template-columns: minmax(96px, 150px) minmax(0, 1fr) 40px; gap: var(--s3); align-items: center; font-size: var(--fs-meta); }
+.row button, .row a { all: unset; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.row button:focus-visible { outline: 3px solid var(--crossing); outline-offset: 2px; }
+.track { height: 18px; display: flex; background: var(--line); border-radius: 2px; overflow: hidden; }
+.track i { display: block; height: 100%; }
+.k { background: var(--stop); }
+.sv { background: var(--caution); }
+.n { background: var(--kerb); }
+.val { text-align: end; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.key { display: flex; flex-wrap: wrap; gap: var(--s3); font-size: var(--fs-label); color: var(--kerb); }
+.key span { display: inline-flex; align-items: center; gap: var(--s1); }
+.key i { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.clockWrap { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr); gap: var(--s4); align-items: center; }
+@media (max-width: 520px) { .clockWrap { grid-template-columns: minmax(0, 1fr); } }
+.clock { width: 100%; max-width: 240px; aspect-ratio: 1; }
+.months { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3px; align-items: end; height: 120px; }
+.months div { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; height: 100%; font-size: 11px; color: var(--kerb); }
+.months i { display: block; width: 100%; background: var(--stop); border-radius: 2px 2px 0 0; min-height: 2px; }
+.months .winter i { background: var(--asphalt); }
+.years { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px; align-items: end; height: 160px; }
+.years div { display: flex; flex-direction: column-reverse; align-items: stretch; gap: 2px; height: 100%; justify-content: flex-start; font-size: 11px; color: var(--kerb); text-align: center; }
+.years b { font-weight: 400; font-family: var(--mono); }
+.years i { display: block; border-radius: 1px; }
+.years i.k { background: var(--stop); }
+.years i.sv { background: var(--caution); }
+.yearsLabel { display: flex; justify-content: space-between; font: 11px var(--mono); color: var(--kerb); }
+.icbc { display: grid; gap: var(--s1); font-size: var(--fs-meta); }
+.icbcRow { display: grid; grid-template-columns: 48px minmax(0, 1fr) 64px; gap: var(--s3); align-items: center; }
+.icbcRow i { display: block; height: 14px; background: var(--asphalt); border-radius: 2px; }

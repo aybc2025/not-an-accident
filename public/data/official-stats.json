@@ -1,0 +1,30 @@
+{
+  "icbc": {
+    "label": "Crashes reported to ICBC in New Westminster",
+    "note": "ICBC counts every crash reported to it, including property damage only. These are context for the scale of the problem, not a count of serious or fatal crashes.",
+    "source": { "outlet": "ICBC", "title": "ICBC Reported Crashes (Tableau Public)", "url": "https://public.tableau.com/app/profile/icbc/viz/ICBCReportedCrashes/ICBCReportedCrashes", "retrieved": "2026-12-02" },
+    "years": [2021, 2022, 2023, 2024, 2025],
+    "series": {
+      "all": [3754, 4275, 4364, 4700, 4647],
+      "pedestrian": [35, 44, 61, 59, 57],
+      "cyclist": [16, 30, 20, 29, 26],
+      "heavyVehicle": [305, 341, 318, 291, 315]
+    }
+  },
+  "statements": [
+    {
+      "text": "City transportation staff told council in March 2025 that New Westminster typically sees one or two traffic deaths a year.",
+      "source": { "outlet": "New West Record", "title": "Can New West end transportation-related fatalities and serious injuries?", "url": "https://newwestrecord.ca/local-news/can-new-west-end-transportation-related-fatalities-and-serious-injuries-10394807" }
+    }
+  ],
+  "policy": [
+    { "date": "2017-06-08", "text": "Council lowered the speed limit to 30 km/h on bikeways and greenways.", "url": "https://www.newwestcity.ca/2017/06/08/city-of-new-westminster-lowers-speed-limits-to-30-kmh-on-bikeways.php" },
+    { "date": "2025-03-17", "text": "Council endorsed the terms of reference for a Vision Zero task force.", "url": "https://newwestrecord.ca/local-news/can-new-west-end-transportation-related-fatalities-and-serious-injuries-10394807" },
+    { "date": "2025-08-26", "text": "School-zone 30 km/h hours extended to 7 a.m. to 10 p.m. on school days.", "url": "https://www.newwestcity.ca/2025/08/26/city-of-new-westminster-extends-30-kmh-school-zone-hours-to-7am-10pm.php" },
+    { "date": "2025-10-28", "text": "The city launched its Vision Zero Task Force with police, fire, Fraser Health and the Ministry of Transportation and Transit.", "url": "https://www.newwestcity.ca/2025/10/28/city-of-new-westminster-launches-vision-zero-task-force.php" }
+  ],
+  "network": {
+    "majorShare": 0.126,
+    "note": "Share of the city's public street centreline length on the TransLink Major Road Network or provincial highways, from City of New Westminster open data."
+  }
+}

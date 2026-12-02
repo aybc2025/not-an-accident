@@ -1,0 +1,36 @@
+/* Visual system (approved spec v1). Every colour, size and space in the app comes from here.
+   Palette: the materials of the street. Concrete ground, asphalt ink, road-paint white,
+   stop red = fatal only, warning amber = serious injury only, crossing yellow-green = solutions/focus. */
+:root {
+  --concrete: #ecedeb;
+  --asphalt: #22262a;
+  --asphalt-2: #34393e;   /* raised surfaces on asphalt bands */
+  --asphalt-3: #4a5056;   /* rules and inactive marks on asphalt */
+  --paint: #ffffff;
+  --stop: #c8102e;        /* fatal only; text-safe on paint/concrete */
+  --caution: #f2a900;     /* serious injury only; text only on asphalt */
+  --crossing: #cde03a;    /* solutions + focus; on asphalt only */
+  --kerb: #5e656c;        /* secondary text on light grounds */
+  --kerb-light: #c9cdd1;  /* secondary text on asphalt */
+  --line: #d3d6d4;        /* hairlines on light grounds */
+  --river: #b9cbd3;       /* map water, decorative only */
+
+  --font: 'Overpass', 'Arial Narrow', system-ui, sans-serif;
+  --mono: 'Overpass Mono', ui-monospace, Menlo, monospace;
+  --fs-label: 12px;
+  --fs-meta: 14px;
+  --fs-body: 16px;
+  --fs-heading: 20px;
+  --fs-title: 28px;
+  --fs-display: clamp(32px, 6vw, 56px);
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 72px;
+  --r: 4px;
+  --r-sheet: 12px;
+  --e1: 0 1px 2px rgb(34 38 42 / 20%), 0 4px 12px rgb(34 38 42 / 12%);
+  --e2: 0 12px 32px rgb(34 38 42 / 22%);
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --content: 1240px;
+}

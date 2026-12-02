@@ -1,0 +1,25 @@
+.row { display: flex; gap: var(--s2); overflow-x: auto; padding: var(--s3) var(--s4); background: var(--paint); border-bottom: 1px solid var(--line); scrollbar-width: none; }
+.row::-webkit-scrollbar { display: none; }
+.side { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.chip {
+  flex: none; display: inline-flex; align-items: center; gap: var(--s2); min-height: 40px; padding: 0 var(--s3);
+  border-radius: var(--r); border: 1px solid var(--asphalt); background: var(--paint); color: var(--asphalt);
+  font-size: var(--fs-meta); font-weight: 700; cursor: pointer; white-space: nowrap;
+}
+.chip[aria-pressed='true'] { background: var(--asphalt); color: var(--paint); }
+.side .chip { background: transparent; color: var(--paint); border-color: var(--asphalt-3); }
+.side .chip[aria-pressed='true'] { background: var(--paint); color: var(--asphalt); border-color: var(--paint); }
+.dotF { width: 10px; height: 10px; border-radius: 50%; background: var(--stop); box-shadow: 0 0 0 1.5px var(--paint); }
+.dotS { width: 10px; height: 10px; border-radius: 50%; background: var(--caution); box-shadow: 0 0 0 1.5px var(--asphalt); }
+.more { position: relative; }
+.panel {
+  position: absolute; z-index: 20; inset-block-start: calc(100% + var(--s2)); inset-inline-start: 0; width: 260px;
+  background: var(--paint); color: var(--asphalt); border-radius: var(--r); box-shadow: var(--e2); padding: var(--s3);
+  animation: pop 160ms var(--ease-out); transform-origin: top left;
+}
+.panel fieldset { border: 0; margin: 0 0 var(--s3); padding: 0; }
+.panel legend { font-size: var(--fs-label); font-weight: 700; color: var(--kerb); margin-bottom: var(--s1); }
+.panel label { display: flex; gap: var(--s2); align-items: center; min-height: 36px; font-size: var(--fs-meta); }
+.panel input { width: 18px; height: 18px; accent-color: var(--asphalt); }
+.fixedPanel { position: fixed; inset: auto var(--s3) calc(64px + env(safe-area-inset-bottom)) var(--s3); width: auto; }
+@keyframes pop { from { opacity: 0; transform: scale(.96); } }

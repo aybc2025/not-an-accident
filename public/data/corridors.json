@@ -1,0 +1,16 @@
+{
+  "corridors": [
+    { "slug": "mcbride", "name": "McBride Boulevard", "match": "McBride", "owner": "mrn",
+      "path": [[-122.89765, 49.21113], [-122.91695, 49.22469]], "ends": ["Columbia St / Pattullo Bridge", "10th Ave"] },
+    { "slug": "stewardson", "name": "Stewardson Way", "match": "Stewardson", "owner": "mrn",
+      "path": [[-122.9409, 49.20191], [-122.9264, 49.20237], [-122.92226, 49.20085]], "ends": ["Marine Way", "12th St"] },
+    { "slug": "e-columbia-brunette", "name": "East Columbia Street and Brunette Avenue", "match": "East Columbia|Brunette|Braid", "owner": "mrn",
+      "path": [[-122.89765, 49.21113], [-122.89298, 49.22197], [-122.88283, 49.23137]], "ends": ["McBride Blvd", "Braid St"] },
+    { "slug": "e-eighth", "name": "East 8th Avenue", "match": "East 8th Avenue", "owner": "city",
+      "path": [[-122.91196, 49.22247], [-122.89447, 49.23166]], "ends": ["McBride Blvd", "Braid St"] },
+    { "slug": "tenth", "name": "10th Avenue", "match": "10th Avenue", "owner": "mrn",
+      "path": [[-122.95205, 49.20578], [-122.92762, 49.21895], [-122.91695, 49.22469]], "ends": ["20th St", "McBride Blvd"] },
+    { "slug": "boyd", "name": "Boyd Street, Queensborough", "match": "Boyd", "owner": "mrn",
+      "path": [[-122.9485, 49.19006], [-122.94249, 49.19266]], "ends": ["Highway 91A", "Wood St"] }
+  ]
+}

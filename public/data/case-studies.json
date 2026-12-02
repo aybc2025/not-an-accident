@@ -1,0 +1,57 @@
+{
+  "cases": [
+    {
+      "place": "Hoboken, New Jersey",
+      "population": "about 60,000",
+      "result": "No traffic deaths since January 2017",
+      "did": "Started with daylighting at intersections, then added curb extensions, more visible crosswalks, adjusted signal timing and lower speed limits, prioritising streets near schools, parks and senior centres.",
+      "sources": [
+        { "title": "Planetizen: Hoboken celebrates 9 years without a traffic death (2026)", "url": "https://www.planetizen.com/news/2026/04/137297-hoboken-celebrates-9-years-without-traffic-death" },
+        { "title": "Fortune / AP: Hoboken has wiped out traffic fatalities (2024)", "url": "https://fortune.com/2024/03/02/hoboken-new-jersey-no-traffic-fatalities-7-years-pedestrians/" }
+      ]
+    },
+    {
+      "place": "Helsinki, Finland",
+      "population": "about 650,000",
+      "result": "No pedestrian deaths in 2019, a first since records began in 1960",
+      "did": "Cut speed limits step by step since the 1980s until almost every street was 30 km/h by 2019, with more traffic cameras and upgraded crossings.",
+      "sources": [
+        { "title": "City of Helsinki: No pedestrian fatalities in Helsinki traffic last year", "url": "https://www.hel.fi/en/news/no-pedestrian-fatalities-in-helsinki-traffic-last-year" },
+        { "title": "Transport for London: Vision Zero case study, Helsinki", "url": "https://content.tfl.gov.uk/vision-zero-case-study-helsinki.pdf" }
+      ]
+    },
+    {
+      "place": "Oslo, Norway",
+      "population": "about 680,000",
+      "result": "No pedestrian or cyclist deaths in 2019 and again in 2023",
+      "did": "Reduced car traffic in the centre, set 30 km/h on most streets, added raised crossings, speed bumps and roundabouts, and created 'heart zones' around schools.",
+      "sources": [
+        { "title": "EU Urban Mobility Observatory: Two capitals cut pedestrian and cyclist deaths to zero", "url": "https://urban-mobility-observatory.transport.ec.europa.eu/news-events/news/two-european-capitals-cut-pedestrian-and-cyclist-deaths-zero-after-traffic-changes-2020-03-24_en" },
+        { "title": "Transport for London: Vision Zero case study, Oslo", "url": "https://content.tfl.gov.uk/vision-zero-case-study-oslo.pdf" }
+      ]
+    },
+    {
+      "place": "Bologna, Italy",
+      "population": null,
+      "result": "Road deaths roughly halved in the first year, with no pedestrian deaths for the first time since 1991",
+      "did": "Made 30 km/h the limit on 70% of city streets in January 2024, backed by €24 million for physical traffic calming, pedestrian space and cycle paths.",
+      "sources": [
+        { "title": "European Transport Safety Council: Bologna's new speed limits bring positive changes", "url": "https://etsc.eu/30-km-h-bolognas-new-speed-limits-bring-positive-changes-lower-insurance-costs-in-the-uk-greece-consulting-on-national-rollout/" },
+        { "title": "EU Road Safety Charter: 2024 urban category winner, Bologna", "url": "https://road-safety-charter.ec.europa.eu/content/our-2024-urban-category-winner-commune-di-bologna-italy" }
+      ]
+    },
+    {
+      "place": "London, United Kingdom",
+      "population": null,
+      "result": "Fatal truck collisions where driver vision was a factor fell 75%",
+      "did": "Introduced a Direct Vision Standard requiring heavy trucks to meet a minimum cab-visibility rating, or fit safety equipment, to enter the city.",
+      "sources": [
+        { "title": "Transport for London: lorry safety progress (2023)", "url": "https://www.tfl.gov.uk/info-for/media/press-releases/2023/june/tfl-and-london-councils-progress-plans-to-further-improve-lorry-safety-in-london" }
+      ]
+    }
+  ],
+  "nearby": [
+    { "text": "Vancouver council approved 30 km/h on local streets in July 2025 and adopted a Vision Zero Safe Mobility Plan in June 2026.", "url": "https://vancouver.ca/news-calendar/30-kmh-speed-limits-coming-to-local-streets-july-2025.aspx" },
+    { "text": "Richmond adopted 30 km/h on local residential roads in nearly 50 neighbourhoods in June 2026.", "url": "https://richmond.ca/services/transportation/safespeed.htm" }
+  ]
+}

@@ -1,0 +1,1772 @@
+{
+  "incidents": [
+    {
+      "id": "2015-05-01-twelfth-stewardson",
+      "date": "2015-05-01",
+      "time": "08:45",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Motorcyclist killed at 12th Street and Stewardson Way",
+      "severity": "fatal",
+      "location": {
+        "text": "12th Street at Stewardson Way",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "TWELFTH ST",
+            "STEWARDSON WAY"
+          ]
+        },
+        "lng": -122.92226,
+        "lat": 49.20085,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Downtown"
+      },
+      "people": [
+        {
+          "mode": "motorcycle",
+          "role": "rider",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "motorcycle",
+        "commercial-truck"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "During the Friday morning commute, a motorcycle and a delivery truck collided at the 12th Street and Stewardson Way intersection. The rider died. Police said the truck driver cooperated with the investigation.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "NWPD investigating fatal collision",
+          "url": "https://nwpolice.org/?p=3769",
+          "published": "2015-05-01",
+          "type": "police"
+        },
+        {
+          "outlet": "Global News",
+          "title": "New Westminster Police investigating fatal collision",
+          "url": "https://globalnews.ca/news/1973868/new-westminster-police-investigating-fatal-collision/",
+          "published": "2015-05-01",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Motorcyclist killed in crash with delivery truck",
+          "url": "https://bc.ctvnews.ca/motorcyclist-killed-in-crash-with-delivery-truck-1.2354462",
+          "published": "2015-05-01",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2016-02-05-brunette-sherbrooke",
+      "date": "2016-02-05",
+      "time": "15:25",
+      "timeApprox": false,
+      "datePrecision": "day",
+      "title": "Cyclist killed by a semi-truck on Brunette Avenue",
+      "severity": "fatal",
+      "location": {
+        "text": "Brunette Avenue at Sherbrooke Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "BRUNETTE AVE",
+            "SHERBROOKE ST"
+          ]
+        },
+        "lng": -122.88669,
+        "lat": 49.22778,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Brunette Creek"
+      },
+      "people": [
+        {
+          "mode": "cycling",
+          "role": "rider",
+          "outcome": "killed",
+          "ageGroup": "adult",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "semi"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A man riding a bicycle was hit by a northbound tractor-trailer near Sherbrooke Street on a Friday afternoon. He was taken to hospital with critical injuries and died.",
+      "sources": [
+        {
+          "outlet": "CBC News",
+          "title": "Vancouver cyclist dies after colliding with semi-truck in New Westminster",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/vancouver-cyclist-dies-after-colliding-with-semi-truck-in-new-westminster-1.3437461",
+          "published": "2016-02-07",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Vancouver cyclist struck by semi truck dies",
+          "url": "https://bc.ctvnews.ca/vancouver-cyclist-struck-by-semi-truck-dies-1.2767945",
+          "published": "2016-02-06",
+          "type": "news"
+        },
+        {
+          "outlet": "New Westminster Police",
+          "title": "Update: NWPD investigating serious collision",
+          "url": "https://www.nwpolice.org/blog/category/motor-vehicle-incident/page/2/",
+          "published": "2016-02-06",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2018-04-boyd-wood",
+      "date": "2018-04-01",
+      "time": "13:30",
+      "timeApprox": true,
+      "datePrecision": "month",
+      "title": "Skateboarder killed beside a semi-truck in Queensborough",
+      "severity": "fatal",
+      "location": {
+        "text": "Boyd Street near Wood Street, under the Queensborough Bridge",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "BOYD ST",
+            "WOOD ST"
+          ]
+        },
+        "lng": -122.94249,
+        "lat": 49.19266,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Queensborough"
+      },
+      "people": [
+        {
+          "mode": "skateboard",
+          "role": "rider",
+          "outcome": "killed",
+          "ageGroup": "adult",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "semi"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "On a Friday afternoon in April 2018, a man on a skateboard collided with the side of an eastbound semi-trailer near a crosswalk under the Queensborough Bridge connector. He died in hospital. The truck driver stayed at the scene.",
+      "sources": [
+        {
+          "outlet": "Global News",
+          "title": "Skateboarder dies after collision with semi-truck near Queensborough Bridge",
+          "url": "https://globalnews.ca/news/4158698/skateboarder-dead-semi-truck-new-westminster/",
+          "published": "2018-04",
+          "type": "news"
+        },
+        {
+          "outlet": "New West Record",
+          "title": "Skateboarder killed in collision in New Westminster",
+          "url": "https://www.newwestrecord.ca/local-news/update-skateboarder-killed-in-collision-in-new-westminster-3073171",
+          "published": "2018-04",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian fatally struck by semi truck in New Westminster",
+          "url": "https://bc.ctvnews.ca/mobile/pedestrian-fatally-struck-by-semi-truck-in-new-westminster-1.3895601",
+          "published": "2018-04",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02",
+        "note": "Exact day not published in the sources found; shown as April 2018."
+      }
+    },
+    {
+      "id": "2018-06-19-tenth-ave",
+      "date": "2018-06-19",
+      "time": "08:30",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Motorcyclist killed on 10th Avenue",
+      "severity": "fatal",
+      "location": {
+        "text": "10th Avenue between McBride Boulevard and 6th Street",
+        "geocode": {
+          "type": "between",
+          "streets": [
+            [
+              "MCBRIDE BLVD",
+              "TENTH AVE"
+            ],
+            [
+              "TENTH AVE",
+              "SIXTH ST"
+            ]
+          ]
+        },
+        "lng": -122.92228,
+        "lat": 49.22182,
+        "roadOwner": "mrn",
+        "precision": "block",
+        "neighbourhood": "Glenbrooke North"
+      },
+      "people": [
+        {
+          "mode": "motorcycle",
+          "role": "rider",
+          "outcome": "killed",
+          "ageGroup": "adult",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "motorcycle",
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A motorcycle and a car collided on 10th Avenue during the Tuesday morning rush hour. The rider, a Vancouver man, died. The road was closed for several hours.",
+      "sources": [
+        {
+          "outlet": "Global News",
+          "title": "Vancouver man dead following motorcycle crash in New Westminster",
+          "url": "https://globalnews.ca/news/4284311/new-westminster-motorcycle-crash/",
+          "published": "2018-06-19",
+          "type": "news"
+        },
+        {
+          "outlet": "Daily Hive",
+          "title": "Motorcyclist dead after crash in New Westminster this morning",
+          "url": "https://dailyhive.com/vancouver/new-westminster-motorcyclist-fatal-crash",
+          "published": "2018-06-19",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2019-09-21-stewardson-fourth",
+      "date": "2019-09-21",
+      "time": "15:45",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Motorcyclist killed on Stewardson Way",
+      "severity": "fatal",
+      "location": {
+        "text": "1600 block Stewardson Way, near 4th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "FOURTH AVE",
+            "STEWARDSON WAY"
+          ]
+        },
+        "lng": -122.9292,
+        "lat": 49.20345,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Brow of the Hill"
+      },
+      "people": [
+        {
+          "mode": "motorcycle",
+          "role": "rider",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "motorcycle",
+        "van"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A motorcycle and a van collided on Stewardson Way under the SkyTrain guideway on a Saturday afternoon. The rider died. Stewardson Way was closed until about midnight.",
+      "sources": [
+        {
+          "outlet": "CBC News",
+          "title": "Motorcyclist killed after collision with van in New Westminster",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/new-westminster-fatal-collision-1.5293170",
+          "published": "2019-09-21",
+          "type": "news"
+        },
+        {
+          "outlet": "Global News",
+          "title": "Motorcyclist killed in New Westminster collision",
+          "url": "https://globalnews.ca/news/5936066/motorcyclist-killed-new-westminster-collision/",
+          "published": "2019-09-22",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Crash involving motorcycle kills 1 in New Westminster",
+          "url": "https://bc.ctvnews.ca/crash-involving-motorcycle-kills-1-in-new-westminster-1.4605028",
+          "published": "2019-09-22",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2022-01-20-royal-fourth",
+      "date": "2022-01-20",
+      "time": "05:45",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian killed at Royal Avenue and 4th Street",
+      "severity": "fatal",
+      "location": {
+        "text": "Royal Avenue at 4th Street, across from City Hall",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "ROYAL AVE",
+            "FOURTH ST"
+          ]
+        },
+        "lng": -122.9084,
+        "lat": 49.20706,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Queens Park"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": "adult",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A man walking at Royal Avenue and 4th Street was hit by a driver before dawn on a Thursday. He was taken to Royal Columbian Hospital with life-threatening injuries and later died. The driver stayed at the scene.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Charge approved in connection to fatal motor vehicle incident",
+          "url": "https://www.nwpolice.org/blog/2023/01/25/charge-approved-in-connection-to-fatal-motor-vehicle-incident/",
+          "published": "2023-01-25",
+          "type": "police"
+        },
+        {
+          "outlet": "Indo-Canadian Voice",
+          "title": "Pedestrian-involved collision in New Westminster",
+          "url": "https://voiceonline.com/pedestrian-involved-collision-in-new-westminster-2/",
+          "published": "2022-01-20",
+          "type": "news"
+        },
+        {
+          "outlet": "New West Record",
+          "title": "Drivers urged to avoid New West street after pedestrian struck",
+          "url": "https://www.vancouverisawesome.com/new-west-record-archive/news/drivers-urged-to-avoid-new-west-street-after-pedestrian-struck-4975147",
+          "published": "2022-01-20",
+          "type": "news"
+        }
+      ],
+      "followUps": [
+        {
+          "date": "2023-01-16",
+          "text": "Crown approved a charge of dangerous operation of a motor vehicle causing death against the driver.",
+          "url": "https://www.nwpolice.org/blog/2023/01/25/charge-approved-in-connection-to-fatal-motor-vehicle-incident/"
+        }
+      ],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2022-07-26-tenth-sixth",
+      "date": "2022-07-26",
+      "time": "23:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Two teenagers killed at 10th Avenue and 6th Street",
+      "severity": "fatal",
+      "location": {
+        "text": "10th Avenue at 6th Street, on the Burnaby border",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "TENTH AVE",
+            "SIXTH ST"
+          ]
+        },
+        "border": true,
+        "lng": -122.92762,
+        "lat": 49.21895,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Glenbrooke North"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "occupant",
+          "outcome": "killed",
+          "ageGroup": "15-19",
+          "gender": "man"
+        },
+        {
+          "mode": "vehicle",
+          "role": "occupant",
+          "outcome": "killed",
+          "ageGroup": "15-19",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "car",
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false,
+        "policePursuit": true
+      },
+      "summary": "Two young men driving home from a soccer game were killed when a car that had sped away from a Transit Police traffic stop crashed into their car at 10th Avenue and 6th Street. The other driver and a passenger ran from the scene and were arrested nearby.",
+      "sources": [
+        {
+          "outlet": "CBC News",
+          "title": "2 dead in crash near Burnaby-New West border as vehicle flees Transit Police",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/new-westminster-fatal-crash-1.6534122",
+          "published": "2022-07-27",
+          "type": "news"
+        },
+        {
+          "outlet": "Global News",
+          "title": "Vigil held for teens killed by alleged fugitive driver in New Westminster",
+          "url": "https://globalnews.ca/news/9029293/crash-vigil-new-westminster/",
+          "published": "2022-08-01",
+          "type": "news"
+        },
+        {
+          "outlet": "CBC News",
+          "title": "Multiple charges laid against man in crash that killed 2 B.C. teens",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/charges-new-west-crash-1.6903582",
+          "published": "2023-07",
+          "type": "news"
+        }
+      ],
+      "followUps": [
+        {
+          "date": "2023-07",
+          "text": "A 27-year-old man was charged in connection with the crash.",
+          "url": "https://www.cbc.ca/news/canada/british-columbia/charges-new-west-crash-1.6903582"
+        }
+      ],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02",
+        "note": "The intersection is on the New Westminster and Burnaby boundary."
+      }
+    },
+    {
+      "id": "2022-11-08-e-eighth-chilliwack",
+      "date": "2022-11-08",
+      "time": "19:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian killed by a transit bus on East 8th Avenue",
+      "severity": "fatal",
+      "location": {
+        "text": "300 block East 8th Avenue, near Chilliwack Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "E EIGHTH AVE",
+            "CHILLIWACK ST"
+          ]
+        },
+        "lng": -122.90236,
+        "lat": 49.22753,
+        "roadOwner": "city",
+        "precision": "intersection",
+        "neighbourhood": "Victory Heights"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "bus"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A person who had just stepped out of their own vehicle was hit by a Coast Mountain transit bus on East 8th Avenue on a Tuesday evening and died.",
+      "sources": [
+        {
+          "outlet": "Global News",
+          "title": "Pedestrian struck and killed by transit bus in New Westminster",
+          "url": "https://globalnews.ca/news/9266280/new-westminster-transit-bus-fatal",
+          "published": "2022-11-09",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian dies after being struck by bus in New Westminster",
+          "url": "https://bc.ctvnews.ca/pedestrian-dies-after-being-struck-by-bus-in-new-westminster-1.6146221",
+          "published": "2022-11-09",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2023-02-19-e-columbia",
+      "date": "2023-02-19",
+      "time": "12:30",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian killed by a semi-truck on East Columbia Street",
+      "severity": "fatal",
+      "location": {
+        "text": "100 block East Columbia Street, near Royal Columbian Hospital",
+        "geocode": {
+          "type": "block",
+          "street": "E Columbia St",
+          "block": "100"
+        },
+        "lng": -122.89295,
+        "lat": 49.22266,
+        "roadOwner": "mrn",
+        "precision": "block",
+        "neighbourhood": "Brunette Creek"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": "adult",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "semi"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A man walking on East Columbia Street was hit by a semi-truck on a Sunday around midday and died. Police later said they found no evidence of a crime. His death prompted residents and the mayor to call for a Vision Zero strategy.",
+      "sources": [
+        {
+          "outlet": "Global News",
+          "title": "Pedestrian struck and killed by semi in New Westminster",
+          "url": "https://globalnews.ca/news/9499095/new-westminster-bc-pedestrian-killed/",
+          "published": "2023-02-20",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "No evidence to support criminal charges in fatal New Westminster crash, police say",
+          "url": "https://bc.ctvnews.ca/no-evidence-to-support-criminal-charges-in-fatal-new-westminster-crash-police-say-1.6287027",
+          "published": "2023-02",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "New Westminster residents, mayor push for 'Vision Zero' strategy following pedestrian death",
+          "url": "https://bc.ctvnews.ca/new-westminster-residents-mayor-push-for-vision-zero-strategy-following-pedestrian-death-1.6290387",
+          "published": "2023-02",
+          "type": "news"
+        }
+      ],
+      "followUps": [
+        {
+          "date": "2023-02",
+          "text": "Police said dashcam video and witness statements did not show evidence of a crime; no charges.",
+          "url": "https://bc.ctvnews.ca/no-evidence-to-support-criminal-charges-in-fatal-new-westminster-crash-police-say-1.6287027"
+        }
+      ],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2023-03-15-e-eighth-sapperton",
+      "date": "2023-03-15",
+      "time": "06:40",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Single-vehicle crash kills one on East 8th Avenue",
+      "severity": "fatal",
+      "location": {
+        "text": "East 8th Avenue between Richmond Street and East Columbia Street, Sapperton",
+        "geocode": {
+          "type": "between",
+          "streets": [
+            [
+              "E EIGHTH AVE",
+              "RICHMOND ST"
+            ],
+            [
+              "E COLUMBIA ST",
+              "E EIGHTH AVE"
+            ]
+          ]
+        },
+        "lng": -122.89561,
+        "lat": 49.231,
+        "roadOwner": "city",
+        "precision": "block",
+        "neighbourhood": "Sapperton"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "occupant",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": true,
+        "hitAndRun": false
+      },
+      "summary": "One person died in an early-morning single-vehicle crash on East 8th Avenue in Sapperton. The crash knocked out power to nearby homes.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police respond to fatal single vehicle collision in Sapperton neighbourhood",
+          "url": "https://nwpolice.org/?p=10423",
+          "published": "2023-03-15",
+          "type": "police"
+        },
+        {
+          "outlet": "New West Record",
+          "title": "New West police investigate traffic fatality on East 8th Avenue",
+          "url": "https://newwestrecord.ca/local-news/road-closure-new-west-police-investigate-motor-vehicle-incident-on-east-8th-6702842",
+          "published": "2023-03-15",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2023-09-20-quayside",
+      "date": "2023-09-20",
+      "time": "19:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Driver killed in three-vehicle crash at a Quayside parkade entrance",
+      "severity": "fatal",
+      "location": {
+        "text": "Quayside Drive at K de K Court, entrance to an underground parkade",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "QUAYSIDE DR",
+            "K DE K CRT"
+          ]
+        },
+        "lng": -122.91579,
+        "lat": 49.1989,
+        "roadOwner": "private",
+        "precision": "intersection",
+        "neighbourhood": "Downtown"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "driver",
+          "outcome": "killed",
+          "ageGroup": "adult",
+          "gender": "woman"
+        }
+      ],
+      "vehicles": [
+        "car",
+        "car",
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false,
+        "parkingLot": true
+      },
+      "summary": "Three vehicles were involved in a crash at the entrance to a residential underground parkade on a Wednesday evening. A woman driving one of them was found unresponsive and died. Police said no pedestrians were involved and a medical episode had not been ruled out.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police respond to fatal collision in Quayside neighbourhood",
+          "url": "https://nwpolice.org/?p=11023",
+          "published": "2023-09-21",
+          "type": "police"
+        },
+        {
+          "outlet": "New West Record",
+          "title": "New Westminster police investigating fatal Quayside collision",
+          "url": "https://newwestrecord.ca/local-news/new-westminster-police-investigating-fatal-quayside-collision-7581554",
+          "published": "2023-09-21",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2023-12-10-princess",
+      "date": "2023-12-10",
+      "time": "13:45",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian killed on Princess Street in Uptown",
+      "severity": "fatal",
+      "location": {
+        "text": "700 block Princess Street, between 6th and 8th Streets, near Royal City Centre",
+        "geocode": {
+          "type": "between",
+          "streets": [
+            [
+              "SIXTH ST",
+              "PRINCESS ST"
+            ],
+            [
+              "PRINCESS ST",
+              "EIGHTH ST"
+            ]
+          ]
+        },
+        "lng": -122.92299,
+        "lat": 49.21282,
+        "roadOwner": "city",
+        "precision": "block",
+        "neighbourhood": "Uptown"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A person walking on Princess Street near Royal City Centre was hit by a driver on a Sunday afternoon and died. The driver stayed at the scene.",
+      "sources": [
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian struck, killed in New Westminster: police",
+          "url": "https://bc.ctvnews.ca/pedestrian-struck-killed-in-new-westminster-police-1.6681796",
+          "published": "2023-12-11",
+          "type": "news"
+        },
+        {
+          "outlet": "New West Record",
+          "title": "Pedestrian dies after being struck in New Westminster",
+          "url": "https://www.newwestrecord.ca/local-news/pedestrian-dies-after-being-struck-in-new-westminster-7955644",
+          "published": "2023-12-11",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2024-05-11-e-columbia",
+      "date": "2024-05-11",
+      "time": null,
+      "timeApprox": false,
+      "datePrecision": "day",
+      "title": "Driver killed in single-vehicle crash on East Columbia Street",
+      "severity": "fatal",
+      "location": {
+        "text": "East Columbia Street, heading toward Downtown",
+        "geocode": {
+          "type": "block",
+          "street": "E Columbia St",
+          "block": "100"
+        },
+        "precision": "approximate",
+        "lng": -122.89295,
+        "lat": 49.22266,
+        "roadOwner": "mrn",
+        "neighbourhood": "Brunette Creek"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "driver",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": true,
+        "hitAndRun": false
+      },
+      "summary": "A driver heading west toward Downtown hit a pole and a concrete retaining wall on East Columbia Street on a Saturday and died. It was the same stretch where a pedestrian was killed in February 2023.",
+      "sources": [
+        {
+          "outlet": "New West Record",
+          "title": "Motorist dies in single-vehicle crash in New Westminster",
+          "url": "https://www.newwestrecord.ca/local-news/motorist-dies-in-single-vehicle-crash-in-new-westminster-8738113",
+          "published": "2024-05",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02",
+        "note": "Exact block not published; placed in the area the source describes."
+      }
+    },
+    {
+      "id": "2024-12-18-mcbride-300",
+      "date": "2024-12-18",
+      "time": "06:25",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian killed on McBride Boulevard before dawn",
+      "severity": "fatal",
+      "location": {
+        "text": "300 block McBride Boulevard",
+        "geocode": {
+          "type": "block",
+          "street": "McBride Blvd",
+          "block": "300"
+        },
+        "lng": -122.90363,
+        "lat": 49.2158,
+        "roadOwner": "mrn",
+        "precision": "block",
+        "neighbourhood": "Glenbrooke South"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A person walking on McBride Boulevard was hit by a car on a dark Wednesday morning and died. The driver stayed at the scene. Police said lighting may have been a factor.",
+      "sources": [
+        {
+          "outlet": "Global News",
+          "title": "Pedestrian struck and killed in New Westminster on Wednesday",
+          "url": "https://globalnews.ca/news/10924138/fatal-pedestrian-crash-new-westminster/",
+          "published": "2024-12-18",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian dead after being struck by car in New Westminster",
+          "url": "https://bc.ctvnews.ca/pedestrian-dead-after-being-struck-by-car-in-new-westminster-1.7150176",
+          "published": "2024-12-18",
+          "type": "news"
+        },
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police investigating pedestrian struck by vehicle in the 300 block of McBride Boulevard",
+          "url": "https://www.nwpolice.org/blog/category/traffic/",
+          "published": "2024-12-18",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2025-02-11-mcbride-eighth",
+      "date": "2025-02-11",
+      "time": "19:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian killed by a commercial truck at McBride Boulevard and 8th Avenue",
+      "severity": "fatal",
+      "location": {
+        "text": "McBride Boulevard at 8th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "MCBRIDE BLVD",
+            "EIGHTH AVE"
+          ]
+        },
+        "lng": -122.91199,
+        "lat": 49.22241,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Glenbrooke North"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": "50-59",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "commercial-truck"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A 54-year-old New Westminster man was hit by the driver of a drilling truck at McBride Boulevard and 8th Avenue on a Tuesday evening and died at the scene. It was the second pedestrian death on McBride in under two months.",
+      "sources": [
+        {
+          "outlet": "Burnaby Now",
+          "title": "Pedestrian killed after being struck by drilling truck on McBride Boulevard",
+          "url": "https://burnabynow.com/highlights/pedestrian-killed-after-being-struck-by-drilling-truck-on-mcbride-boulevard-10224135",
+          "published": "2025-02-12",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian struck and killed by truck in New Westminster, B.C.",
+          "url": "https://www.ctvnews.ca/vancouver/article/pedestrian-struck-and-killed-by-truck-in-new-westminster-bc/",
+          "published": "2025-02-12",
+          "type": "news"
+        },
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police begin investigation into fatal pedestrian motor vehicle incident at McBride and 8th Avenue",
+          "url": "https://www.nwpolice.org/?p=13059",
+          "published": "2025-02-11",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2025-04-03-cumberland-seventh",
+      "date": "2025-04-03",
+      "time": "11:40",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Person dies after single-vehicle crash on Cumberland Street",
+      "severity": "fatal",
+      "location": {
+        "text": "Cumberland Street at East 7th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "E SEVENTH AVE",
+            "CUMBERLAND ST"
+          ]
+        },
+        "lng": -122.90657,
+        "lat": 49.22276,
+        "roadOwner": "city",
+        "precision": "intersection",
+        "neighbourhood": "Victory Heights"
+      },
+      "people": [
+        {
+          "mode": "unknown",
+          "role": null,
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": true,
+        "hitAndRun": false
+      },
+      "summary": "A person taken to hospital after a single-vehicle crash at Cumberland Street and East 7th Avenue, with injuries that first seemed minor, died two days later. Police have not said whether the person was in the vehicle.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police investigate a fatal single vehicle collision on Cumberland Street",
+          "url": "https://nwpolice.org/?p=13304",
+          "published": "2025-04",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2025-07-13-stewardson-fifth",
+      "date": "2025-07-13",
+      "time": "08:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Fatal crash on Stewardson Way near 5th Avenue",
+      "severity": "fatal",
+      "location": {
+        "text": "Stewardson Way near 5th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "STEWARDSON WAY",
+            "FIFTH AVE"
+          ]
+        },
+        "lng": -122.93381,
+        "lat": 49.20392,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Brow of the Hill"
+      },
+      "people": [
+        {
+          "mode": "unknown",
+          "role": null,
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "unknown"
+      ],
+      "circumstances": {
+        "singleVehicle": null,
+        "hitAndRun": false
+      },
+      "summary": "One person died in a crash on Stewardson Way near 5th Avenue early on a Sunday morning. The road was closed in both directions for several hours. Police have not released who was involved.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police respond to fatal collision on Stewardson Way",
+          "url": "https://www.nwpolice.org/blog/2025/07/13/police-respond-to-fatal-collision-on-stewardson-way/",
+          "published": "2025-07-13",
+          "type": "police"
+        },
+        {
+          "outlet": "Indo-Canadian Voice",
+          "title": "Fatal collision on Stewardson Way in New Westminster",
+          "url": "https://voiceonline.com/fatal-collision-on-stewardson-way-in-new-westminster/",
+          "published": "2025-07-13",
+          "type": "news"
+        },
+        {
+          "outlet": "Daily Hive",
+          "title": "Fatal weekend on Metro Vancouver roads leaves four people dead",
+          "url": "https://dailyhive.com/vancouver/metro-vancouver-roads-weekend-fatal-crashes",
+          "published": "2025-07-14",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2026-01-23-boyd-parking-lot",
+      "date": "2026-01-23",
+      "time": "16:45",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Senior killed by a driver in a Queensborough parking lot",
+      "severity": "fatal",
+      "location": {
+        "text": "Parking lot, 800 block Boyd Street, Queensborough",
+        "geocode": {
+          "type": "block",
+          "street": "Boyd St",
+          "block": "800"
+        },
+        "lng": -122.94555,
+        "lat": 49.19131,
+        "roadOwner": "private",
+        "precision": "block",
+        "neighbourhood": "Queensborough"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": "senior",
+          "gender": "woman"
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false,
+        "parkingLot": true
+      },
+      "summary": "An elderly woman was hit by a driver in a parking lot on Boyd Street late on a Friday afternoon. She was taken to hospital and died. The driver stayed at the scene and cooperated.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Officers respond to fatal pedestrian collision in 800 block of Boyd Street",
+          "url": "https://www.nwpolice.org/news-media/media-releases/officers-respond-to-fatal-pedestrian-collision-in-800-block-of-boyd-street/",
+          "published": "2026-01-26",
+          "type": "police"
+        },
+        {
+          "outlet": "Indo-Canadian Voice",
+          "title": "Fatal pedestrian collision in New Westminster parking lot",
+          "url": "https://voiceonline.com/fatal-pedestrian-collision-in-new-westminster-parking-lot/",
+          "published": "2026-01-23",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Senior dies after being hit by vehicle in New Westminster parking lot",
+          "url": "https://www.ctvnews.ca/vancouver/article/senior-dies-after-being-hit-by-vehicle-in-new-westminster-parking-lot/",
+          "published": "2026-01-24",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2026-11-30-e-sixth-mckay",
+      "date": "2026-11-30",
+      "time": "14:55",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Driver killed when car hits a tree on East 6th Avenue",
+      "severity": "fatal",
+      "location": {
+        "text": "East 6th Avenue at McKay Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "E SIXTH AVE",
+            "MCKAY ST"
+          ]
+        },
+        "lng": -122.9026,
+        "lat": 49.22521,
+        "roadOwner": "city",
+        "precision": "intersection",
+        "neighbourhood": "Victory Heights"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "driver",
+          "outcome": "killed",
+          "ageGroup": "adult",
+          "gender": "man"
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": true,
+        "hitAndRun": false
+      },
+      "summary": "A sedan struck a tree at East 6th Avenue and McKay Street on a Monday afternoon. The man driving died at the scene. The cause has not been determined.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police Investigating Fatal Single-Vehicle Collision in New Westminster",
+          "url": "https://www.nwpolice.org/news-media/media-releases/police-investigating-fatal-single-vehicle-collision-in-new-westminster/",
+          "published": "2026-11-30",
+          "type": "police"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "New Westminster crash leaves driver dead",
+          "url": "https://www.ctvnews.ca/vancouver/article/driver-dead-after-new-westminster-crash/",
+          "published": "2026-11-30",
+          "type": "news"
+        },
+        {
+          "outlet": "Freshet News",
+          "title": "Police investigating fatal collision in New Westminster",
+          "url": "https://www.freshetnews.ca/police-investigating-fatal-collision-in-new-westminster/",
+          "published": "2026-12-01",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2016-11-07-mcbride-800",
+      "date": "2016-11-07",
+      "time": "14:30",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Senior seriously injured while walking on McBride Boulevard",
+      "severity": "serious",
+      "location": {
+        "text": "800 block McBride Boulevard",
+        "geocode": {
+          "type": "block",
+          "street": "McBride Blvd",
+          "block": "800"
+        },
+        "lng": -122.9132,
+        "lat": 49.22331,
+        "roadOwner": "mrn",
+        "precision": "block",
+        "neighbourhood": "Glenbrooke North"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": "senior",
+          "gender": "woman"
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "An elderly woman walking in the 800 block of McBride Boulevard was seriously injured when she was hit by a vehicle on a Monday afternoon.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "NWPD investigates serious collision",
+          "url": "https://www.nwpolice.org/blog/category/motor-vehicle-incident/page/2/",
+          "published": "2016-11-07",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2020-10-30-braid-industrial",
+      "date": "2020-10-30",
+      "time": "17:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Cyclist seriously injured by a tractor-trailer in the Braid industrial area",
+      "severity": "serious",
+      "location": {
+        "text": "Braid industrial area",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "BRUNETTE AVE",
+            "BRAID ST"
+          ]
+        },
+        "precision": "approximate",
+        "lng": -122.88283,
+        "lat": 49.23137,
+        "roadOwner": "mrn",
+        "neighbourhood": "Brunette Creek"
+      },
+      "people": [
+        {
+          "mode": "cycling",
+          "role": "rider",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "semi"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A person on a bicycle was hit by the driver of a tractor-trailer in the Braid industrial area on a Friday evening and taken to hospital with significant injuries.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "NWPD respond to a collision involving a cyclist and driver of a tractor trailer in the Braid industrial area",
+          "url": "https://www.nwpolice.org/blog/category/motor-vehicle-incident/page/2/",
+          "published": "2020-10-30",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02",
+        "note": "Exact street not published; placed at Braid Street and Brunette Avenue."
+      }
+    },
+    {
+      "id": "2020-12-05-sixth-fifth",
+      "date": "2020-12-05",
+      "time": "14:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Woman, 72, critically injured in a 6th Street crosswalk",
+      "severity": "serious",
+      "location": {
+        "text": "6th Street at 5th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "FIFTH AVE",
+            "SIXTH ST"
+          ]
+        },
+        "lng": -122.91856,
+        "lat": 49.21175,
+        "roadOwner": "city",
+        "precision": "intersection",
+        "neighbourhood": "Uptown"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": "senior",
+          "gender": "woman"
+        }
+      ],
+      "vehicles": [
+        "suv-pickup"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A 72-year-old woman crossing 6th Street in the crosswalk at 5th Avenue was hit by an SUV on a Saturday afternoon and taken to hospital in critical condition.",
+      "sources": [
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian in critical condition after New Westminster crash",
+          "url": "https://bc.ctvnews.ca/pedestrian-in-critical-condition-after-new-westminster-crash-1.5219019",
+          "published": "2020-12-05",
+          "type": "news"
+        },
+        {
+          "outlet": "New Westminster Police",
+          "title": "Pedestrian struck by driver and suffers serious injuries",
+          "url": "https://www.nwpolice.org/blog/category/motor-vehicle-incident/",
+          "published": "2020-12-06",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2024-11-13-mcbride-eighth",
+      "date": "2024-11-13",
+      "time": "17:20",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian seriously injured at McBride Boulevard and 8th Avenue",
+      "severity": "serious",
+      "location": {
+        "text": "McBride Boulevard at 8th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "MCBRIDE BLVD",
+            "EIGHTH AVE"
+          ]
+        },
+        "lng": -122.91199,
+        "lat": 49.22241,
+        "roadOwner": "mrn",
+        "precision": "intersection",
+        "neighbourhood": "Glenbrooke North"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A person walking at McBride Boulevard and 8th Avenue was hit by a driver on a Wednesday evening and seriously injured. The driver stayed at the scene. Three months later a pedestrian was killed at the same intersection.",
+      "sources": [
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian struck, seriously injured in New Westminster",
+          "url": "https://bc.ctvnews.ca/pedestrian-struck-seriously-injured-in-new-westminster-1.7110031",
+          "published": "2024-11-14",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2024-12-23-stewardson-twelfth",
+      "date": "2024-12-23",
+      "time": "10:50",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Person critically injured when a steel load crushed a truck cab",
+      "severity": "serious",
+      "location": {
+        "text": "Stewardson Way near 12th Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "TWELFTH ST",
+            "STEWARDSON WAY"
+          ]
+        },
+        "precision": "approximate",
+        "lng": -122.92226,
+        "lat": 49.20085,
+        "roadOwner": "mrn",
+        "neighbourhood": "Downtown"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "occupant",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "commercial-truck"
+      ],
+      "circumstances": {
+        "singleVehicle": true,
+        "hitAndRun": false
+      },
+      "summary": "Steel beams on a flatbed truck shifted forward and crushed the back of the cab on Stewardson Way near 12th Street on a Monday morning. One person was taken to hospital in critical condition.",
+      "sources": [
+        {
+          "outlet": "CTV News",
+          "title": "1 person in critical condition after crash in New Westminster, B.C.",
+          "url": "https://bc.ctvnews.ca/1-person-in-critical-condition-after-crash-in-new-westminster-b-c-1.7156181",
+          "published": "2024-12-23",
+          "type": "news"
+        },
+        {
+          "outlet": "New West Record",
+          "title": "Commercial truck incident closes Stewardson Way in New West",
+          "url": "https://newwestrecord.ca/local-news/commercial-truck-incident-closes-stewardson-way-in-new-west-9998815",
+          "published": "2024-12-23",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2026-01-19-e-eighth-cumberland",
+      "date": "2026-01-19",
+      "time": "02:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Three people seriously injured at East 8th Avenue and Cumberland Street",
+      "severity": "serious",
+      "location": {
+        "text": "East 8th Avenue at Cumberland Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "E EIGHTH AVE",
+            "CUMBERLAND ST"
+          ]
+        },
+        "lng": -122.90848,
+        "lat": 49.2243,
+        "roadOwner": "city",
+        "precision": "intersection",
+        "neighbourhood": "Victory Heights"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "occupant",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        },
+        {
+          "mode": "vehicle",
+          "role": "occupant",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        },
+        {
+          "mode": "vehicle",
+          "role": "occupant",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car",
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": true
+      },
+      "summary": "Two cars collided at East 8th Avenue and Cumberland Street around 2 a.m. on a Monday, damaging a nearby home. Three people went to hospital with serious injuries. One of the drivers ran from the scene.",
+      "sources": [
+        {
+          "outlet": "CTV News",
+          "title": "Crash in New Westminster, B.C., sends 3 to hospital with serious injuries",
+          "url": "https://www.ctvnews.ca/vancouver/article/crash-in-new-westminster-bc-sends-3-to-hospital-with-serous-injuries/",
+          "published": "2026-01-19",
+          "type": "news"
+        },
+        {
+          "outlet": "Indo-Canadian Voice",
+          "title": "New Westminster Police appeal for witnesses after Monday's collision",
+          "url": "https://voiceonline.com/new-westminster-police-appeal-for-witnesses-after-mondays-collision/",
+          "published": "2026-01-20",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2026-03-28-eighth-fourth",
+      "date": "2026-03-28",
+      "time": "21:40",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian seriously injured at 8th Street and 4th Avenue",
+      "severity": "serious",
+      "location": {
+        "text": "8th Street at 4th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "FOURTH AVE",
+            "EIGHTH ST"
+          ]
+        },
+        "lng": -122.9203,
+        "lat": 49.20825,
+        "roadOwner": "city",
+        "precision": "intersection",
+        "neighbourhood": "Uptown"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A person walking at 8th Street and 4th Avenue was hit by a driver on a Saturday night and was still in hospital with serious injuries two days later. The driver stayed at the scene.",
+      "sources": [
+        {
+          "outlet": "Freshet News",
+          "title": "Pedestrian and motorcyclist injured in two separate collisions in New Westminster",
+          "url": "https://www.freshetnews.ca/pedestrian-and-motorcyclist-injured-in-two-separate-collisions-in-new-westminster/",
+          "published": "2026-03-30",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-02",
+        "checkedOn": "2026-12-02"
+      }
+    }
+  ]
+}

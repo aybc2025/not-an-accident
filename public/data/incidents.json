@@ -875,20 +875,22 @@
       "time": null,
       "timeApprox": false,
       "datePrecision": "day",
-      "title": "Driver killed in single-vehicle crash on East Columbia Street",
+      "title": "Driver killed in single-vehicle crash at Brunette Avenue and East Columbia Street",
       "severity": "fatal",
       "location": {
-        "text": "East Columbia Street, heading toward Downtown",
+        "text": "Brunette Avenue at East Columbia Street",
         "geocode": {
-          "type": "block",
-          "street": "E Columbia St",
-          "block": "100"
+          "type": "intersection",
+          "streets": [
+            "BRUNETTE AVE",
+            "E COLUMBIA ST"
+          ]
         },
-        "precision": "approximate",
-        "lng": -122.89295,
-        "lat": 49.22266,
+        "lng": -122.89298,
+        "lat": 49.22197,
         "roadOwner": "mrn",
-        "neighbourhood": "Brunette Creek"
+        "neighbourhood": "Brunette Creek",
+        "precision": "intersection"
       },
       "people": [
         {
@@ -914,6 +916,13 @@
           "url": "https://www.newwestrecord.ca/local-news/motorist-dies-in-single-vehicle-crash-in-new-westminster-8738113",
           "published": "2024-05",
           "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Man killed in New Westminster crash: police",
+          "url": "https://bc.ctvnews.ca/man-killed-in-new-westminster-crash-police-1.6883961",
+          "published": "2024-05-11",
+          "type": "news"
         }
       ],
       "followUps": [],
@@ -921,7 +930,7 @@
         "status": "verified",
         "addedBy": "manual",
         "addedOn": "2026-12-02",
-        "checkedOn": "2026-12-02",
+        "checkedOn": "2026-12-05",
         "note": "Exact block not published; placed in the area the source describes."
       }
     },
@@ -1766,6 +1775,357 @@
         "addedBy": "manual",
         "addedOn": "2026-12-02",
         "checkedOn": "2026-12-02"
+      }
+    },
+    {
+      "id": "2023-07-13-royal-tenth",
+      "date": "2023-07-13",
+      "time": "07:16",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Driver seriously injured at Royal Avenue and 10th Street",
+      "severity": "serious",
+      "location": {
+        "text": "Royal Avenue at 10th Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "ROYAL AVE",
+            "TENTH ST"
+          ]
+        },
+        "lng": -122.91738,
+        "lat": 49.20208,
+        "roadOwner": "mrn",
+        "neighbourhood": "Downtown",
+        "precision": "intersection"
+      },
+      "people": [
+        {
+          "mode": "vehicle",
+          "role": "driver",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "unknown",
+        "unknown"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "Two vehicles collided at Royal Avenue and 10th Street early on a Thursday morning. Police said they were treating one driver's injuries as serious. Royal Avenue and 10th Street were closed for about four hours.",
+      "sources": [
+        {
+          "outlet": "New West Record",
+          "title": "New West roads reopen after two-vehicle collision on Royal Avenue",
+          "url": "https://www.newwestrecord.ca/local-news/major-roads-in-new-westminster-closed-for-collision-probe-7272460",
+          "published": "2023-07-13",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-05",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "2023-10-23-sixth-ave-eighth-st",
+      "date": "2023-10-23",
+      "time": "20:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Senior seriously injured by hit-and-run driver at 6th Avenue and 8th Street",
+      "severity": "serious",
+      "location": {
+        "text": "Gas station parking lot at 6th Avenue and 8th Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "SIXTH AVE",
+            "EIGHTH ST"
+          ]
+        },
+        "lng": -122.92401,
+        "lat": 49.21117,
+        "roadOwner": "city",
+        "neighbourhood": "Uptown",
+        "precision": "intersection"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": "senior",
+          "gender": "male"
+        }
+      ],
+      "vehicles": [
+        "suv-pickup"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": true,
+        "parkingLot": true
+      },
+      "summary": "A man in his eighties was hit by the driver of a white pickup truck in a gas station lot at 6th Avenue and 8th Street on a Monday evening. He went to hospital with serious injuries. The driver left before police arrived.",
+      "sources": [
+        {
+          "outlet": "CTV News",
+          "title": "Senior seriously injured in hit-and-run in New Westminster, police say",
+          "url": "https://bc.ctvnews.ca/senior-seriously-injured-in-hit-and-run-in-new-westminster-police-say-1.6615292",
+          "published": "2023-10-24",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-05",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "2024-12-22-clarkson-600",
+      "date": "2024-12-22",
+      "time": "23:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian seriously injured on the 600 block of Clarkson Street",
+      "severity": "serious",
+      "location": {
+        "text": "600 block Clarkson Street, behind Carnarvon Street, Downtown",
+        "geocode": {
+          "type": "block",
+          "street": "Clarkson St",
+          "block": "600"
+        },
+        "lng": -122.90942,
+        "lat": 49.20307,
+        "roadOwner": "city",
+        "neighbourhood": "Downtown",
+        "precision": "block"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "car"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": true
+      },
+      "summary": "A driver leaving a parkade on the 600 block of Clarkson Street hit a person walking late on a Sunday night. Police said the pedestrian was seriously injured. The driver left but later came forward to police.",
+      "sources": [
+        {
+          "outlet": "New West Record",
+          "title": "Police investigate after driver hit pedestrian in downtown New West",
+          "url": "https://www.newwestrecord.ca/local-news/police-investigate-after-driver-hit-pedestrian-in-downtown-new-west-10037036",
+          "published": "2025-01-07",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-05",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "2026-01-11-costco-parking-lot",
+      "date": "2026-01-11",
+      "time": null,
+      "timeApprox": false,
+      "datePrecision": "day",
+      "title": "Pedestrian seriously injured in the Queensborough Costco parking lot",
+      "severity": "serious",
+      "location": {
+        "text": "Costco parking lot near Gifford Street and Tanaka Court, Queensborough",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "TANAKA CRT",
+            "GIFFORD ST"
+          ]
+        },
+        "lng": -122.95342,
+        "lat": 49.18623,
+        "roadOwner": "city",
+        "neighbourhood": "Queensborough",
+        "precision": "intersection"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "unknown"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false,
+        "parkingLot": true
+      },
+      "summary": "A driver hit a person walking in the Costco parking lot in Queensborough on a Sunday afternoon. Police said the pedestrian was seriously injured.",
+      "sources": [
+        {
+          "outlet": "CityNews",
+          "title": "Driver strikes, injures pedestrian in Queensborough Costco lot",
+          "url": "https://vancouver.citynews.ca/2026/01/12/pedestrian-struck-in-new-westminster-costco-lot/",
+          "published": "2026-01-12",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-05",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "2026-01-20-sixth-belmont",
+      "date": "2026-01-20",
+      "time": "07:26",
+      "timeApprox": false,
+      "datePrecision": "day",
+      "title": "Pedestrian seriously injured at 6th Street and Belmont Street",
+      "severity": "serious",
+      "location": {
+        "text": "6th Street at Belmont Street",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "SIXTH ST",
+            "BELMONT ST"
+          ]
+        },
+        "lng": -122.91944,
+        "lat": 49.21245,
+        "roadOwner": "city",
+        "neighbourhood": "Uptown",
+        "precision": "intersection"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": "male"
+        }
+      ],
+      "vehicles": [
+        "unknown"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A driver hit a man walking near 6th Street and Belmont Street on a Tuesday morning. He went to hospital with serious injuries, and 6th Street was closed for the investigation.",
+      "sources": [
+        {
+          "outlet": "CityNews",
+          "title": "Police in the Lower Mainland investigating three collisions involving pedestrians",
+          "url": "https://vancouver.citynews.ca/2026/01/20/police-lower-mainland-investigating-three-collisions-pedestrians/",
+          "published": "2026-01-20",
+          "type": "news"
+        },
+        {
+          "outlet": "New Westminster Police",
+          "title": "Pedestrian struck near 6th Street and Belmont (post on X)",
+          "url": "https://x.com/NewWestPD/status/2013656586799976537",
+          "published": "2026-01-20",
+          "type": "police"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-05",
+        "checkedOn": "2026-12-05"
+      }
+    },
+    {
+      "id": "2026-09-16-eighth-eighth",
+      "date": "2026-09-16",
+      "time": "14:00",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Motorcyclist seriously injured at 8th Street and 8th Avenue",
+      "severity": "serious",
+      "location": {
+        "text": "8th Street at 8th Avenue",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "EIGHTH AVE",
+            "EIGHTH ST"
+          ]
+        },
+        "lng": -122.92763,
+        "lat": 49.21402,
+        "roadOwner": "city",
+        "neighbourhood": "Uptown",
+        "precision": "intersection"
+      },
+      "people": [
+        {
+          "mode": "motorcycle",
+          "role": "rider",
+          "outcome": "serious",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "motorcycle",
+        "suv-pickup"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A motorcycle and a pickup truck collided at 8th Street and 8th Avenue on a Wednesday afternoon. The rider went to hospital with serious injuries that were not life-threatening. The pickup driver stayed at the scene.",
+      "sources": [
+        {
+          "outlet": "Indo-Canadian Voice",
+          "title": "New Westminster collision involving motorcycle and pickup truck",
+          "url": "https://voiceonline.com/new-westminster-collision-involving-motorcycle-and-pickup-truck/",
+          "published": "2026-09-16",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "manual",
+        "addedOn": "2026-12-05",
+        "checkedOn": "2026-12-05"
       }
     }
   ]

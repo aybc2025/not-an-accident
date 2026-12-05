@@ -1,8 +1,12 @@
 {
-  "lastChecked": "2026-12-02",
-  "lastChanged": "2026-12-02",
+  "lastChecked": "2026-12-05",
+  "lastChanged": "2026-12-05",
   "since": "2015-01-01",
   "changelog": [
+    {
+      "date": "2026-12-05",
+      "text": "Added six serious-injury crashes found by comparing with Vision Zero Vancouver's crash map data: Royal Avenue at 10th Street (2023), 6th Avenue at 8th Street (2023), 600 block Clarkson Street (2024), Queensborough Costco lot, 6th Street at Belmont Street, and 8th Street at 8th Avenue (2026). Corrected the location of the May 2024 crash to Brunette Avenue at East Columbia Street."
+    },
     {
       "date": "2026-12-02",
       "text": "First edition: 19 fatal crashes (20 people killed) and 7 serious-injury crashes reported from January 2015 to November 2026."

@@ -10,7 +10,7 @@
 .bars { display: flex; gap: 3px; height: 28px; align-items: stretch; }
 @media (min-width: 900px) { .bars { height: 34px; } }
 .bar {
-  flex: 1 1 0; max-width: 22px; background: var(--paint); border-radius: 1px;
+  flex: 1 1 0; max-width: 22px; background: var(--stop); border-radius: 1px;
   transform-origin: bottom; animation: rise 420ms var(--ease-out) both;
 }
 .bar.injury { background: var(--caution); flex-basis: 0; max-width: 12px; }

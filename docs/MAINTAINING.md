@@ -74,7 +74,7 @@ Palette (the materials of the street):
 
 Type: Overpass 400/600/700/900 for everything; Overpass Mono 400/700 for numbers, dates and times. Bundled with `@fontsource`. Scale: 12 / 14 / 16 / 20 / 28 / display clamp(32–56).
 Spacing: 4 / 8 / 12 / 16 / 24 / 32 / 48 / 72. Radius: 4px everywhere; the phone bottom sheet's top corners are 12px. Elevation: `--e1` for map controls, `--e2` for the incident window and sheet.
-Motion: `--ease-out` for entering, `--ease-drawer` for the sheet. Popup 180ms, sheet 320ms, map fly-to 600ms. The one orchestrated moment is the crosswalk bars rising on first load. Reduced motion removes movement.
+Motion: `--ease-out` for entering, `--ease-drawer` for the sheet. Popup 180ms, sheet 320ms, map fly-to 600ms. The one orchestrated moment is the crosswalk bars rising on first load: one stop-red bar per person killed, one caution-yellow bar per person seriously injured. Reduced motion removes movement.
 Markers: fatal = 14px stop-red circle with a white ring; serious = 11px amber circle with an asphalt ring. Size carries severity as well as colour.
 
 ## App icons

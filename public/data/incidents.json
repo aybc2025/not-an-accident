@@ -2127,6 +2127,84 @@
         "addedOn": "2026-12-05",
         "checkedOn": "2026-12-05"
       }
+    },
+    {
+      "id": "2026-12-04-quayside-reliance",
+      "date": "2026-12-04",
+      "time": "23:37",
+      "timeApprox": true,
+      "datePrecision": "day",
+      "title": "Pedestrian killed at Quayside Drive and Reliance Court",
+      "severity": "fatal",
+      "location": {
+        "text": "Quayside Drive at Reliance Court",
+        "geocode": {
+          "type": "intersection",
+          "streets": [
+            "QUAYSIDE DR",
+            "RELIANCE CRT"
+          ]
+        },
+        "lng": -122.91845,
+        "lat": 49.19905,
+        "roadOwner": "city",
+        "neighbourhood": "Downtown",
+        "precision": "intersection"
+      },
+      "people": [
+        {
+          "mode": "walking",
+          "role": "pedestrian",
+          "outcome": "killed",
+          "ageGroup": null,
+          "gender": null
+        }
+      ],
+      "vehicles": [
+        "unknown"
+      ],
+      "circumstances": {
+        "singleVehicle": false,
+        "hitAndRun": false
+      },
+      "summary": "A driver struck a pedestrian at Quayside Drive and Reliance Court late on a Friday night, and the pedestrian died. The driver stayed at the scene and cooperated with police. The police major crime unit is investigating, and no cause has been reported.",
+      "sources": [
+        {
+          "outlet": "New Westminster Police",
+          "title": "Police Investigating After Pedestrian Struck and Fatally Injured on Quayside Drive",
+          "url": "https://www.nwpolice.org/news-media/media-releases/police-investigating-after-pedestrian-struck-and-fatally-injured-on-quayside-drive/",
+          "published": "2026-12-07",
+          "type": "police"
+        },
+        {
+          "outlet": "The Canadian Press / iNFOnews",
+          "title": "Pedestrian killed after being struck by vehicle in New Westminster, B.C.",
+          "url": "https://infonews.ca/news/8004493/pedestrian-killed-after-being-struck-by-vehicle-in-new-westminster-bc/",
+          "published": "2026-12-07",
+          "type": "news"
+        },
+        {
+          "outlet": "CTV News",
+          "title": "Pedestrian dead after New Westminster collision",
+          "url": "https://www.ctvnews.ca/vancouver/article/pedestrian-dead-after-new-westminster-collision/",
+          "published": "2026-12-07",
+          "type": "news"
+        },
+        {
+          "outlet": "Indo-Canadian Voice",
+          "title": "Pedestrian fatally injured on New Westminster’s Quayside Drive",
+          "url": "https://voiceonline.com/pedestrian-fatally-injured-on-new-westminsters-quayside-drive/",
+          "published": "2026-12-07",
+          "type": "news"
+        }
+      ],
+      "followUps": [],
+      "review": {
+        "status": "verified",
+        "addedBy": "scheduled-task",
+        "addedOn": "2026-12-07",
+        "checkedOn": "2026-12-07"
+      }
     }
   ]
 }

@@ -25,7 +25,7 @@ export function TimelinePage({ data, route }) {
     <main className={s.page}>
       <header className={s.head}>
         <div className="wrap">
-          <h1>Every crash, newest first</h1>
+          <h1>Crashes Timeline</h1>
           <p>
             {plural(t.crashes, 'crash', 'crashes')} since {data.meta.since.slice(0, 4)}: {plural(t.killed, 'person', 'people')} killed
             and {t.serious} seriously injured. Each record has what was reported, where and when it happened, and links to its sources.

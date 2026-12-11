@@ -7,6 +7,7 @@ Live site: https://aybc2025.github.io/not-an-accident/
 ## What's here
 
 - **Map** of fatal and serious-injury crashes, with filters, a timeline you can play, and a details window for every crash with links to its sources.
+- **Timeline**: every crash as a full record on a vertical line, newest first, grouped by year, with a link to each one.
 - **Data**: charts on who is hurt, when, where and by what, each titled with its finding.
 - **What works**: countermeasures ranked by the strength of the evidence, each matched to the local crashes it addresses, and cities that have reached or approached zero.
 - **Roads**: the corridors where crashes repeat.

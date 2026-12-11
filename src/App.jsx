@@ -6,13 +6,14 @@ import { Loading, ErrorState } from './components/common/States.jsx';
 import { useData } from './hooks/useData.js';
 import { useHashRoute } from './hooks/useHashRoute.js';
 import { MapPage } from './pages/MapPage.jsx';
+import { TimelinePage } from './pages/TimelinePage.jsx';
 import { AnalysisPage } from './pages/AnalysisPage.jsx';
 import { SolutionsPage } from './pages/SolutionsPage.jsx';
 import { CorridorsPage } from './pages/CorridorsPage.jsx';
 import { ActPage } from './pages/ActPage.jsx';
 import { AboutPage } from './pages/AboutPage.jsx';
 
-const PAGES = { map: MapPage, data: AnalysisPage, solutions: SolutionsPage, corridors: CorridorsPage, act: ActPage, about: AboutPage };
+const PAGES = { map: MapPage, timeline: TimelinePage, data: AnalysisPage, solutions: SolutionsPage, corridors: CorridorsPage, act: ActPage, about: AboutPage };
 
 export function App() {
   const data = useData();

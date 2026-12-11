@@ -39,6 +39,7 @@ export const LIGHT = { daylight: 'Daylight', twilight: 'Twilight', dark: 'Dark' 
 
 export const ROUTES = [
   { id: 'map', label: 'Map' },
+  { id: 'timeline', label: 'Timeline' },
   { id: 'data', label: 'Data' },
   { id: 'solutions', label: 'What works' },
   { id: 'corridors', label: 'Roads' },

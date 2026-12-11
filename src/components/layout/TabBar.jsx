@@ -2,7 +2,7 @@ import s from './layout.module.css';
 import { ROUTES } from '../../constants.js';
 import { Icon } from '../common/Icon.jsx';
 
-const ICONS = { map: 'map', data: 'data', solutions: 'crossing', corridors: 'road', act: 'act', about: 'about' };
+const ICONS = { map: 'map', timeline: 'timeline', data: 'data', solutions: 'crossing', corridors: 'road', act: 'act', about: 'about' };
 
 export function TabBar({ page }) {
   return (

@@ -1,0 +1,40 @@
+/* Vertical timeline: a road-paint centre line down the left, one marker per crash.
+   Red = a death, amber on asphalt = a serious injury, as everywhere else on the site. */
+.rail { --gutter: 28px; position: relative; }
+.rail > * { max-width: 760px; }
+.rail::before {
+  content: ''; position: absolute; inset: 0 auto 0 calc(max(4vw, var(--s4)) + 9px); width: 4px; border-radius: 2px;
+  background: repeating-linear-gradient(180deg, var(--asphalt) 0 18px, transparent 18px 30px); opacity: .35;
+}
+.year + .year { margin-top: var(--s6); }
+.yearHead {
+  position: sticky; top: 56px; z-index: 2; display: flex; align-items: baseline; gap: var(--s3); flex-wrap: wrap;
+  margin: 0 0 var(--s4); padding: var(--s2) 0 var(--s2) var(--gutter); background: var(--concrete);
+  font-size: var(--fs-title); font-weight: 900;
+}
+.yearHead::before {
+  content: ''; position: absolute; left: 3px; top: 50%; width: 16px; height: 16px; margin-top: -8px;
+  border-radius: 50%; background: var(--asphalt);
+}
+.yearHead small { font: 600 var(--fs-meta)/1.2 var(--font); color: var(--kerb); }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s5); }
+.item { position: relative; padding-inline-start: var(--gutter); scroll-margin-top: 120px; }
+.item::before {
+  content: ''; position: absolute; left: 4px; top: 4px; width: 14px; height: 14px; border-radius: 50%;
+  box-shadow: 0 0 0 3px var(--concrete);
+}
+.fatal::before { background: var(--stop); }
+.serious::before { background: var(--caution); border: 3px solid var(--asphalt); }
+.date { display: block; font-size: var(--fs-meta); font-weight: 700; color: var(--kerb); margin-bottom: var(--s2); line-height: 22px; }
+.card { background: var(--paint); border-radius: var(--r); padding: var(--s4); box-shadow: var(--e1); }
+.fatal .card { border-top: 4px solid var(--stop); }
+.serious .card { border-top: 4px solid var(--caution); }
+.focus .card { outline: 3px solid var(--crossing); outline-offset: 2px; box-shadow: 0 0 0 5px var(--asphalt); }
+@media (min-width: 900px) {
+  .rail { --gutter: 40px; }
+  .card { padding: var(--s5) var(--s6) var(--s6); }
+}
+@media print {
+  .yearHead { position: static; }
+  .card { box-shadow: none; border: 1px solid var(--line); break-inside: avoid; }
+}
